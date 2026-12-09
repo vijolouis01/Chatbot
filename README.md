@@ -68,9 +68,6 @@ powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | ie
 - `clear` — Clear conversation memory.
 - `exit` — Stop the chatbot.
 
-## Security
-Never share your API key or upload your `.env` file to GitHub.
-
 ## Useful uv commands
 - `uv sync` — install dependencies from `pyproject.toml`
 - `uv run python main.py` — run the app in the managed environment
